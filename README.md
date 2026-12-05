@@ -1,1 +1,1 @@
-![Keymap](keymap-drawer/yourboard.svg)
+![Keymap](keymap-drawer/corne.svg)
